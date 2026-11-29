@@ -162,6 +162,17 @@ export default function Index({ briefs = [], auth }) {
                                         </Link>
                                     )}
 
+                                    {brief.doi && (
+                                        <a
+                                            href={`https://doi.org/${brief.doi}`}
+                                            target="_blank"
+                                            rel="noreferrer"
+                                            className="mt-4 inline-flex items-center text-xs font-mono font-semibold text-sienna-deep dark:text-sienna hover:text-ink dark:hover:text-cream transition"
+                                        >
+                                            DOI: {brief.doi}
+                                        </a>
+                                    )}
+
                                     {/* Card Footer */}
                                     <div className="mt-6 pt-4 border-t border-line dark:border-line-dark flex items-center justify-between">
                                         <div className="text-xs">

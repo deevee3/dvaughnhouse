@@ -34,6 +34,7 @@ class Manuscript extends Model
         'word_count',
         'grant_amount',
         'published_at',
+        'doi',
     ];
 
     /**

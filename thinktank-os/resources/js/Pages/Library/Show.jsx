@@ -105,6 +105,19 @@ export default function Show({ manuscript = {}, content = '', related = [], isPr
                             </div>
                         </div>
                     </div>
+                    {manuscript.doi && (
+                        <p className="mt-4 font-mono text-xs text-ink-soft dark:text-cream-soft">
+                            DOI:{' '}
+                            <a
+                                href={`https://doi.org/${manuscript.doi}`}
+                                target="_blank"
+                                rel="noreferrer"
+                                className="text-sienna-deep dark:text-sienna hover:text-ink dark:hover:text-cream transition"
+                            >
+                                {manuscript.doi}
+                            </a>
+                        </p>
+                    )}
                 </div>
 
                 {/* Glenride Attestation Seal */}
