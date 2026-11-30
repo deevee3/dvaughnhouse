@@ -14,7 +14,7 @@ Artisan::command('inspire', function () {
 // (thinktank-scheduler.timer) calls `php artisan schedule:run` every
 // minute (see ATTESTATION-PROTOCOL.md).
 Schedule::command('attestations:digest')
-    ->dailyAt('10:00')
+    ->dailyAt("06:00")
     ->timezone('America/New_York')
     ->withoutOverlapping()
     ->appendOutputTo(storage_path('logs/digest-attestation-scheduler.log'));
@@ -23,7 +23,7 @@ Schedule::command('attestations:digest')
 // request failed or is still pending (protocol §19). A failed TSA
 // request never blocks issuance; this retry stamps the record later.
 Schedule::command('attestations:timestamp-missing')
-    ->dailyAt('10:15')
+    ->dailyAt("06:15")
     ->timezone('America/New_York')
     ->withoutOverlapping()
     ->appendOutputTo(storage_path('logs/digest-attestation-scheduler.log'));
