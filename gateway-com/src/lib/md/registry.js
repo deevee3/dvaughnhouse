@@ -131,9 +131,11 @@ function homeBody() {
       `### ${r.label}\n\n${r.status}\n\n${r.line || ""}\n\n[${r.btn}](${r.href})`,
   ).join("\n\n");
   return [
-    "Understand the system. *Build your way out.*",
+    "I help people and organizations understand, adopt, and use emerging technologies to solve practical problems.",
     "",
     "Independent Researcher, Inventor & Founder · Cincinnati, Ohio",
+    "",
+    `[Work with me](${absUrl("/contact")})`,
     "",
     ...BIO_PARAS,
     "",
@@ -542,11 +544,11 @@ export const ROUTES = [
     mdPath: "/index.md",
     title: "D'Vaughn House | Independent Researcher, Inventor & Founder",
     summary:
-      "D'Vaughn House, independent researcher, inventor, and founder in Cincinnati, Ohio. Researcher. Inventor. Founder.",
+      "D'Vaughn House helps people and organizations use emerging technologies to solve practical problems.",
     aiSummary:
-      "D'Vaughn House is an independent researcher, inventor, and founder. He explores complex problems and builds practical solutions that make knowledge more useful. Founder of Glenride.",
+      "D'Vaughn House helps people and organizations understand, adopt, and use emerging technologies to solve practical problems through AI strategy, research, education, and creative media. Founder of Glenride.",
     description:
-      "D'Vaughn House is an independent researcher, inventor, and founder who explores complex problems and builds practical solutions that make knowledge more useful. Founder of Glenride.",
+      "D'Vaughn House helps people and organizations understand, adopt, and use emerging technologies to solve practical problems through AI strategy, research, education, and creative media. Founder of Glenride.",
     updated: "2026-12-08",
     section: "core",
     render: homeBody,

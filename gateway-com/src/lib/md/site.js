@@ -7,7 +7,7 @@ export const SITE = {
   name: "D'Vaughn House",
   url: "https://dvaughnhouse.com",
   description:
-    "D'Vaughn House is an independent researcher, inventor, and founder who explores complex problems and builds practical solutions that make knowledge more useful. Founder of Glenride.",
+    "D'Vaughn House helps people and organizations understand, adopt, and use emerging technologies to solve practical problems through AI strategy, research, education, and creative media. Founder of Glenride.",
   shortDescription:
     "D'Vaughn House | Independent Researcher, Inventor & Founder",
   person: "D'Vaughn House",

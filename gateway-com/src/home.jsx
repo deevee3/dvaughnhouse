@@ -172,7 +172,18 @@ export function PortfolioHero() {
       </Parallax>
       <div className="ph-hero-shade" aria-hidden="true" />
       <div className="ph-hero-bottom">
-        <h1 className="ph-hero-name hero-enter hero-enter-1">D&rsquo;Vaughn House</h1>
+        <div className="ph-hero-copy">
+          <h1 className="ph-hero-name hero-enter hero-enter-1">D&rsquo;Vaughn House</h1>
+          <p className="ph-hero-positioning hero-enter hero-enter-2">
+            I help people and organizations understand, adopt, and use emerging technologies to solve practical problems.
+          </p>
+          <p className="ph-hero-intro hero-enter hero-enter-3">
+            My work brings together AI strategy and workflow development, research and intelligence, education and workshops, and creative strategy and media.
+          </p>
+          <a className="ph-hero-cta hero-enter hero-enter-3" href="/contact">
+            Work with me
+          </a>
+        </div>
         <a className="ph-work-card hero-enter hero-enter-3" href="/work" aria-label="The Work. See the selected work.">
           <span className="ph-wc-thumb">
             <img src={workThumb} alt="" />

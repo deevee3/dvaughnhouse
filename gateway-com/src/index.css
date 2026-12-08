@@ -242,6 +242,65 @@
     text-shadow: 0 2px 34px rgba(27, 22, 17, 0.5);
   }
 }
+.ph-hero-copy {
+  max-width: 44rem;
+  min-width: 0;
+}
+.ph-hero-positioning {
+  max-width: 40rem;
+  margin: 18px 0 0;
+  font-family: "Bricolage Grotesque", Georgia, serif;
+  font-size: clamp(25px, 3.2vw, 40px);
+  font-weight: 700;
+  line-height: 1.12;
+  letter-spacing: -0.015em;
+  color: #221d18;
+  text-shadow: 0 2px 24px rgba(250, 245, 236, 0.72);
+}
+.ph-hero-intro {
+  max-width: 38rem;
+  margin: 16px 0 0;
+  font-size: clamp(16px, 1.45vw, 19px);
+  line-height: 1.55;
+  color: #332d27;
+  text-shadow: 0 1px 18px rgba(250, 245, 236, 0.78);
+}
+.ph-hero-cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  margin-top: 24px;
+  padding: 0 24px;
+  border-radius: 999px;
+  background: #b84a2b;
+  color: #faf5ec;
+  font-family: "Bricolage Grotesque", Georgia, serif;
+  font-size: 17px;
+  font-weight: 700;
+  text-decoration: none;
+  box-shadow: 0 18px 38px rgba(27, 22, 17, 0.28);
+  transition: transform 0.25s ease, background 0.25s ease;
+}
+.ph-hero-cta:hover {
+  background: #9f3d23;
+  transform: translateY(-2px);
+}
+.ph-hero-cta:focus-visible {
+  outline: 3px solid #221d18;
+  outline-offset: 3px;
+}
+@media (prefers-color-scheme: dark) {
+  .ph-hero-positioning {
+    color: #f3ecdc;
+    text-shadow: 0 2px 28px rgba(27, 22, 17, 0.62);
+  }
+  .ph-hero-intro {
+    color: #f3ecdc;
+    text-shadow: 0 1px 20px rgba(27, 22, 17, 0.72);
+  }
+  .ph-hero-cta:focus-visible { outline-color: #f3ecdc; }
+}
 .ph-work-card {
   flex: none;
   width: min(408px, 100%);
@@ -319,11 +378,18 @@
   margin-left: auto;
 }
 @media (max-width: 820px) {
+  .ph-hero { padding-top: 96px; }
   .ph-hero-bottom {
     flex-direction: column;
     align-items: flex-start;
   }
-  .ph-hero-name { white-space: normal; }
+  .ph-hero-name {
+    font-size: clamp(42px, 13vw, 64px);
+    white-space: normal;
+  }
+  .ph-hero-positioning { margin-top: 14px; }
+  .ph-hero-intro { margin-top: 12px; }
+  .ph-hero-cta { margin-top: 18px; }
   .ph-work-card { width: 100%; }
 }
 
