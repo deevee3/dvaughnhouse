@@ -304,7 +304,7 @@ export function WorkPage() {
             <p className={`${body} mt-3 max-w-3xl`}>
               Older and experimental projects are preserved in the archive with concise descriptions, accurate status labels, and verified links.
             </p>
-            <a href="/projects/archive" className={`${primaryBtn} mt-6`}>Explore the archive</a>
+            <a href="/projects/archive" className={`${primaryBtn} mt-6`}>Explore The Glenride Lab</a>
           </article>
         </section>
       </div>
@@ -437,17 +437,17 @@ export function InsightsPage() {
 
 export function ArchivePage() {
   useEffect(() => {
-    document.title = "Experiments and Independent Builds | D'Vaughn House";
+    document.title = "The Glenride Lab | D'Vaughn House";
     window.scrollTo(0, 0);
   }, []);
   return (
     <div className={`${wrap} py-16 sm:py-20`}>
-      <p className={eyebrow}>Projects archive</p>
+      <p className={eyebrow}>The Glenride Lab</p>
       <h1 className="mt-4 font-display text-5xl font-extrabold tracking-tight text-ink sm:text-6xl dark:text-cream">
-        Experiments and Independent Builds
+        The Glenride Lab
       </h1>
       <p className={`${body} mt-6 max-w-3xl`}>
-        Older projects are preserved here because they show curiosity, experimentation, and technical exploration. Status labels and links were checked before publication.
+        Experiments and independent builds are preserved here because they show curiosity, experimentation, and technical exploration. Status labels and links were checked before publication.
       </p>
       <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
         {ARCHIVE_PROJECTS.map((project) => (

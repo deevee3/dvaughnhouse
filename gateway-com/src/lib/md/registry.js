@@ -64,7 +64,7 @@ const RELATED = {
   ],
   work: [
     { label: "About", href: absUrl("/about") },
-    { label: "Archive", href: absUrl("/projects/archive") },
+    { label: "The Glenride Lab", href: absUrl("/projects/archive") },
     { label: "Glenride", href: "https://glenride.com" },
   ],
   insights: [
@@ -438,7 +438,7 @@ function workBody() {
     "",
     "## Experimental Projects",
     "",
-    `Older and experimental projects are preserved in the [archive](${absUrl("/projects/archive")}).`,
+    `Older and experimental projects are preserved in [The Glenride Lab](${absUrl("/projects/archive")}).`,
   ].join("\n");
 }
 
@@ -492,7 +492,7 @@ function contactBody() {
 
 function archiveBody() {
   return [
-    "Older projects are preserved here because they show curiosity, experimentation, and technical exploration. Status labels and links were checked before publication.",
+    "Experiments and independent builds are preserved here because they show curiosity, experimentation, and technical exploration. Status labels and links were checked before publication.",
     "",
     ...ARCHIVE_PROJECTS.map((project) => `## ${project.name}\n\nStatus: ${project.status}\n\n${project.line}\n\n[Visit ${project.name}](${project.href})`),
   ].join("\n");
@@ -614,10 +614,10 @@ export const ROUTES = [
   {
     path: "/projects/archive",
     mdPath: "/projects/archive.md",
-    title: "Experiments and Independent Builds | D'Vaughn House",
-    summary: "Archived and experimental projects including InspireWrite, Apply, Bot HQ, Dispatch, Homelab, The Free-Will Machine, and Glenride Catalog.",
-    aiSummary: "Project archive with concise descriptions, verified status labels, and checked links.",
-    description: "Experiments and independent builds by D'Vaughn House.",
+    title: "The Glenride Lab | D'Vaughn House",
+    summary: "The Glenride Lab preserves experimental projects including InspireWrite, Apply, Bot HQ, Dispatch, Homelab, The Free-Will Machine, and Glenride Catalog.",
+    aiSummary: "The Glenride Lab with concise descriptions, verified status labels, and checked links.",
+    description: "The Glenride Lab: experiments and independent builds by D'Vaughn House.",
     updated: "2026-12-08",
     section: "core",
     render: archiveBody,

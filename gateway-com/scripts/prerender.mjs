@@ -23,7 +23,7 @@ const titles = {
   "/work/product-development": "Building Practical Software Products | D'Vaughn House",
   "/insights": "Insights | D'Vaughn House",
   "/contact": "Start a Conversation | D'Vaughn House",
-  "/projects/archive": "Experiments and Independent Builds | D'Vaughn House",
+  "/projects/archive": "The Glenride Lab | D'Vaughn House",
   "/resume": "Resume | D'Vaughn House",
   "/donate": "Donate — D'Vaughn House",
   "/patron": "Become a Patron — D'Vaughn House",

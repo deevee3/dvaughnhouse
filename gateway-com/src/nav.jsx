@@ -27,7 +27,7 @@ const MENU = [
   ...PRIMARY_MENU,
   { label: "Projects", href: "/projects" },
   { label: "Thoughts", href: "/thoughts" },
-  { label: "Archive", href: "/projects/archive" },
+  { label: "The Glenride Lab", href: "/projects/archive" },
   { label: "Resume", href: "/resume" },
   { label: "Donate", href: "/donate", accent: true },
   { label: "Patron", href: "/patron" },

@@ -29,7 +29,7 @@ export function ProjectsPage() {
           What I&rsquo;m building.
         </h1>
         <p className="mt-6 max-w-3xl text-[1.0625rem] leading-[1.7] text-ink-soft dark:text-cream-soft">
-          Selected case studies live under <a href="/work" className="font-semibold text-sienna-deep underline underline-offset-4 dark:text-sienna">Work</a>. Older and experimental builds are preserved in the <a href="/projects/archive" className="font-semibold text-sienna-deep underline underline-offset-4 dark:text-sienna">archive</a>.
+          Selected case studies live under <a href="/work" className="font-semibold text-sienna-deep underline underline-offset-4 dark:text-sienna">Work</a>. Older and experimental builds are preserved in <a href="/projects/archive" className="font-semibold text-sienna-deep underline underline-offset-4 dark:text-sienna">The Glenride Lab</a>.
         </p>
       </div>
       <div className="ph-work-gap">
