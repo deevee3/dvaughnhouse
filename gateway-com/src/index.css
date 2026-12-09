@@ -450,6 +450,10 @@
   .site-nav { transition: none; }
 }
 @media (max-width: 900px) {
+  /* Top-align the pinned bio on phones: the first paragraph is taller
+     than the viewport in its narrow column, so centering clips its
+     opening words ("I help people") above the screen. */
+  .ph-bio-on .ph-bio-sticky { justify-content: flex-start; padding-top: 4.5rem; }
   .ph-bio-on .ph-bio-stack { grid-template-columns: 1fr; }
   .ph-bio-on .ph-mani-block { grid-column: 1; grid-row: 1; justify-self: center; }
   .ph-bio-on .ph-mani-block .ph-mani-text { margin-inline: auto; text-align: center; }
