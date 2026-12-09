@@ -203,7 +203,7 @@ export function Motto() {
     <section className="ph-motto" aria-label="Introduction">
       <div className="ph-wrap">
         <h2 className="ph-motto-text reveal reveal-replay">
-          Understand the system. <em>Build your way out.</em>
+          Emerging technology, <em>made practical.</em>
         </h2>
         <p className="ph-motto-role reveal reveal-delay reveal-replay">Independent Researcher, Inventor &amp; Founder &middot; Cincinnati, Ohio</p>
       </div>
