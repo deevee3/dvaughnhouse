@@ -261,9 +261,10 @@
   max-width: 38rem;
   margin: 16px 0 0;
   font-size: clamp(16px, 1.45vw, 19px);
+  font-weight: 500;
   line-height: 1.55;
-  color: #332d27;
-  text-shadow: 0 1px 18px rgba(250, 245, 236, 0.78);
+  color: #221d18;
+  text-shadow: 0 1px 18px rgba(250, 245, 236, 0.92), 0 0 2px rgba(250, 245, 236, 0.9);
 }
 .ph-hero-cta {
   display: inline-flex;
