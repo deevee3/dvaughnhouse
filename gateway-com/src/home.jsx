@@ -175,10 +175,10 @@ export function PortfolioHero() {
         <div className="ph-hero-copy">
           <h1 className="ph-hero-name hero-enter hero-enter-1">D&rsquo;Vaughn House</h1>
           <p className="ph-hero-positioning hero-enter hero-enter-2">
-            I help people and organizations understand, adopt, and use emerging technologies to solve practical problems.
+            Emerging technology, made practical.
           </p>
           <p className="ph-hero-intro hero-enter hero-enter-3">
-            My work brings together AI strategy and workflow development, research and intelligence, education and workshops, and creative strategy and media.
+            I help people and organizations understand, adopt, and use it to solve real problems.
           </p>
           <a className="ph-hero-cta hero-enter hero-enter-3" href="/contact">
             Work with me
@@ -191,10 +191,7 @@ export function PortfolioHero() {
           </span>
           <span className="ph-wc-body">
             <span className="ph-wc-label">The Work</span>
-            <span className="ph-wc-title">Building intelligence infrastructure</span>
-            <span className="ph-wc-line">
-              SpinWave is the database. Pearls is the data framework. ShortageSignal is the first application, and Witness attests the record.
-            </span>
+            <span className="ph-wc-title">Intelligence infrastructure</span>
           </span>
           <span className="ph-wc-arrow" aria-hidden="true">
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round">
