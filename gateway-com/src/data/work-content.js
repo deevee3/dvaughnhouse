@@ -376,9 +376,9 @@ export const ARCHIVE_PROJECTS = [
     href: "https://freewill.dvaughnhouse.com",
   },
   {
-    name: "Glenride Catalog",
+    name: "The Glenride Lab Catalog",
     status: "Live",
-    line: "A public directory of Glenride work with search and filters.",
+    line: "An extension of The Glenride Lab: a public directory of Glenride work with search and filters.",
     href: "https://catalog.glenride.com",
   },
   {

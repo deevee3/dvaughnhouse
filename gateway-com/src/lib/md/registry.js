@@ -615,7 +615,7 @@ export const ROUTES = [
     path: "/projects/archive",
     mdPath: "/projects/archive.md",
     title: "The Glenride Lab | D'Vaughn House",
-    summary: "The Glenride Lab preserves experimental projects including InspireWrite, Apply, Bot HQ, Dispatch, Homelab, The Free-Will Machine, and Glenride Catalog.",
+    summary: "The Glenride Lab preserves experimental projects including InspireWrite, Apply, Bot HQ, Dispatch, Homelab, The Free-Will Machine, and The Glenride Lab Catalog.",
     aiSummary: "The Glenride Lab with concise descriptions, verified status labels, and checked links.",
     description: "The Glenride Lab: experiments and independent builds by D'Vaughn House.",
     updated: "2026-12-08",
