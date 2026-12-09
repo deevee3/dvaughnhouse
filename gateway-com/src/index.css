@@ -450,9 +450,26 @@
   .site-nav { transition: none; }
 }
 @media (max-width: 900px) {
-  .ph-bio-on .ph-bio-stack { grid-template-columns: 1fr; }
-  .ph-bio-on .ph-mani-block { grid-column: 1; grid-row: 1; justify-self: center; }
-  .ph-bio-on .ph-mani-block .ph-mani-text { margin-inline: auto; text-align: center; }
+  .ph-mani-block { padding-inline: 1.25rem; }
+  .ph-mani-text { max-width: 20em; }
+  .ph-bio-on .ph-bio-stack { grid-template-columns: 1fr; padding-inline: 1.25rem; }
+  /* nth-child rules above carry higher specificity than the plain block
+     selector, so the mobile overrides must repeat them or the first
+     paragraph stays pinned to the left in its desktop column width. */
+  .ph-bio-on .ph-mani-block,
+  .ph-bio-on .ph-mani-block:nth-child(1),
+  .ph-bio-on .ph-mani-block:nth-child(2),
+  .ph-bio-on .ph-mani-block:nth-child(3) {
+    grid-column: 1; grid-row: 1; justify-self: stretch; width: 100%;
+  }
+  .ph-bio-on .ph-mani-block .ph-mani-text,
+  .ph-bio-on .ph-mani-block:nth-child(1) .ph-mani-text,
+  .ph-bio-on .ph-mani-block:nth-child(2) .ph-mani-text,
+  .ph-bio-on .ph-mani-block:nth-child(3) .ph-mani-text {
+    margin-inline: auto; text-align: center;
+    font-size: clamp(22px, 6vw, 27px);
+    max-width: 20em;
+  }
 }
 /* Taste container-edges: the story link and the motion-pause button sit
    in a row, so the button is a row item on the container's lines instead
