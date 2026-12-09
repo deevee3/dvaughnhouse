@@ -71,7 +71,7 @@ export const CASE_STUDIES = [
   {
     slug: "pharmaceutical-intelligence",
     category: "Pharmaceutical Intelligence",
-    title: "ShortageSignal / Pearls",
+    title: "Pearls: ShortageSignal",
     pageTitle: "Building Pharmaceutical Intelligence From Fragmented Public Information",
     status: "In development",
     summary:
@@ -393,7 +393,7 @@ export const INSIGHT_ENTRIES = [
   {
     title: "Pharmaceutical intelligence case study",
     category: "Clinical Research and Healthcare Technology",
-    body: "How ShortageSignal and Pearls approach fragmented public shortage information, source attribution, and Human review.",
+    body: "How Pearls: ShortageSignal approaches fragmented public shortage information, source attribution, and Human review.",
     href: "/work/pharmaceutical-intelligence",
     cta: "Read the case study",
   },
