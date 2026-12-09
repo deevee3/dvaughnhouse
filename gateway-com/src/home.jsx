@@ -174,9 +174,6 @@ export function PortfolioHero() {
       <div className="ph-hero-bottom">
         <div className="ph-hero-copy">
           <h1 className="ph-hero-name hero-enter hero-enter-1">D&rsquo;Vaughn House</h1>
-          <a className="ph-hero-cta hero-enter hero-enter-3" href="/contact">
-            Work with me
-          </a>
         </div>
         <a className="ph-work-card hero-enter hero-enter-3" href="/work" aria-label="The Work. See the selected work.">
           <span className="ph-wc-thumb">

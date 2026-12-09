@@ -246,34 +246,6 @@
   max-width: 44rem;
   min-width: 0;
 }
-.ph-hero-cta {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  min-height: 48px;
-  margin-top: 24px;
-  padding: 0 24px;
-  border-radius: 999px;
-  background: #b84a2b;
-  color: #faf5ec;
-  font-family: "Bricolage Grotesque", Georgia, serif;
-  font-size: 17px;
-  font-weight: 700;
-  text-decoration: none;
-  box-shadow: 0 18px 38px rgba(27, 22, 17, 0.28);
-  transition: transform 0.25s ease, background 0.25s ease;
-}
-.ph-hero-cta:hover {
-  background: #9f3d23;
-  transform: translateY(-2px);
-}
-.ph-hero-cta:focus-visible {
-  outline: 3px solid #221d18;
-  outline-offset: 3px;
-}
-@media (prefers-color-scheme: dark) {
-  .ph-hero-cta:focus-visible { outline-color: #f3ecdc; }
-}
 .ph-work-card {
   flex: none;
   width: min(408px, 100%);
@@ -360,7 +332,6 @@
     font-size: clamp(42px, 13vw, 64px);
     white-space: normal;
   }
-  .ph-hero-cta { margin-top: 18px; }
   .ph-work-card { width: 100%; }
 }
 
