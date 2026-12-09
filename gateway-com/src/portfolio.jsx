@@ -442,12 +442,11 @@ export function ArchivePage() {
   }, []);
   return (
     <div className={`${wrap} py-16 sm:py-20`}>
-      <p className={eyebrow}>The Glenride Lab</p>
-      <h1 className="mt-4 font-display text-5xl font-extrabold tracking-tight text-ink sm:text-6xl dark:text-cream">
+      <h1 className="font-display text-5xl font-extrabold tracking-tight text-ink sm:text-6xl dark:text-cream">
         The Glenride Lab
       </h1>
       <p className={`${body} mt-6 max-w-3xl`}>
-        Featured projects from The Glenride Lab.
+        Featured projects.
       </p>
       <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
         {ARCHIVE_PROJECTS.map((project) => (

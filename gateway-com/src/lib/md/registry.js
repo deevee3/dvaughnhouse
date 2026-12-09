@@ -492,7 +492,7 @@ function contactBody() {
 
 function archiveBody() {
   return [
-    "Featured projects from The Glenride Lab.",
+    "Featured projects.",
     "",
     ...ARCHIVE_PROJECTS.map((project) => `## ${project.name}\n\nStatus: ${project.status}\n\n${project.line}\n\n[Visit ${project.name}](${project.href})`),
     "",
