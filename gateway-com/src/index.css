@@ -246,26 +246,6 @@
   max-width: 44rem;
   min-width: 0;
 }
-.ph-hero-positioning {
-  max-width: 36rem;
-  margin: 18px 0 0;
-  font-family: "Bricolage Grotesque", Georgia, serif;
-  font-size: clamp(34px, 4.4vw, 58px);
-  font-weight: 700;
-  line-height: 1.12;
-  letter-spacing: -0.015em;
-  color: #221d18;
-  text-shadow: 0 2px 24px rgba(250, 245, 236, 0.72);
-}
-.ph-hero-intro {
-  max-width: 34rem;
-  margin: 16px 0 0;
-  font-size: clamp(16px, 1.45vw, 19px);
-  font-weight: 500;
-  line-height: 1.55;
-  color: #221d18;
-  text-shadow: 0 1px 18px rgba(250, 245, 236, 0.92), 0 0 2px rgba(250, 245, 236, 0.9);
-}
 .ph-hero-cta {
   display: inline-flex;
   align-items: center;
@@ -292,14 +272,6 @@
   outline-offset: 3px;
 }
 @media (prefers-color-scheme: dark) {
-  .ph-hero-positioning {
-    color: #f3ecdc;
-    text-shadow: 0 2px 28px rgba(27, 22, 17, 0.62);
-  }
-  .ph-hero-intro {
-    color: #f3ecdc;
-    text-shadow: 0 1px 20px rgba(27, 22, 17, 0.72);
-  }
   .ph-hero-cta:focus-visible { outline-color: #f3ecdc; }
 }
 .ph-work-card {
@@ -388,8 +360,6 @@
     font-size: clamp(42px, 13vw, 64px);
     white-space: normal;
   }
-  .ph-hero-positioning { margin-top: 14px; }
-  .ph-hero-intro { margin-top: 12px; }
   .ph-hero-cta { margin-top: 18px; }
   .ph-work-card { width: 100%; }
 }

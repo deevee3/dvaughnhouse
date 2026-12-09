@@ -174,12 +174,6 @@ export function PortfolioHero() {
       <div className="ph-hero-bottom">
         <div className="ph-hero-copy">
           <h1 className="ph-hero-name hero-enter hero-enter-1">D&rsquo;Vaughn House</h1>
-          <p className="ph-hero-positioning hero-enter hero-enter-2">
-            Emerging technology, made practical.
-          </p>
-          <p className="ph-hero-intro hero-enter hero-enter-3">
-            I help people and organizations understand, adopt, and use it to solve real problems.
-          </p>
           <a className="ph-hero-cta hero-enter hero-enter-3" href="/contact">
             Work with me
           </a>
