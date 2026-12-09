@@ -572,7 +572,7 @@ export const ROUTES = [
     mdPath: "/work.md",
     title: "Selected Work | D'Vaughn House",
     summary: "The systems I build. The problems I investigate across pharmaceutical intelligence, knowledge infrastructure, AI operations, product development, and experimental projects.",
-    aiSummary: "Selected work by D'Vaughn House with verified status labels and case studies for Pearls: ShortageSignal, SpinWave and Witness, ThinkTank OS, and D'Quizz.",
+    aiSummary: "Selected work by D'Vaughn House with verified status labels and case studies for Pearls: ShortageSignal, SpinWave, Witness, ThinkTank OS, and D'Quizz.",
     description: "Selected work in pharmaceutical intelligence, knowledge infrastructure, AI operations, and product development.",
     updated: "2026-12-08",
     section: "core",

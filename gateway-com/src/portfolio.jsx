@@ -366,7 +366,7 @@ export function CaseStudyPage({ slug }) {
           </section>
         </div>
         <aside className="space-y-6">
-          {(item.slug === "pharmaceutical-intelligence" || item.slug === "knowledge-infrastructure") ? (
+          {(item.slug === "pharmaceutical-intelligence" || item.slug === "spinwave" || item.slug === "witness") ? (
             <ArchitectureDiagram />
           ) : null}
           <div className={card}>

@@ -937,7 +937,7 @@ export default function App({ path: propPath } = {}) {
   const cleanPath = path.length > 1 && path.endsWith("/") ? path.slice(0, -1) : path;
   const workSlug = cleanPath.startsWith("/work/") ? cleanPath.slice("/work/".length) : null;
   const isWork = cleanPath === "/work";
-  const isCaseStudy = ["pharmaceutical-intelligence", "knowledge-infrastructure", "ai-operations", "product-development"].includes(workSlug);
+  const isCaseStudy = ["pharmaceutical-intelligence", "spinwave", "witness", "ai-operations", "product-development"].includes(workSlug);
   const isInsights = cleanPath === "/insights";
   const isContact = cleanPath === "/contact";
   const isArchive = cleanPath === "/projects/archive";

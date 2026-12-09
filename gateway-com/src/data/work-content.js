@@ -124,47 +124,42 @@ export const CASE_STUDIES = [
     ],
   },
   {
-    slug: "knowledge-infrastructure",
+    slug: "spinwave",
     category: "Knowledge Infrastructure",
-    title: "SpinWave / Witness",
-    pageTitle: "Building Infrastructure for Structured and Verifiable Knowledge",
+    title: "SpinWave",
+    pageTitle: "Building the Database for Structured Knowledge",
     status: "In development",
     summary:
-      "An information infrastructure initiative focused on preserving, organizing, and establishing the provenance of knowledge.",
+      "The database and foundational knowledge infrastructure for preserving, organizing, and managing research and information.",
     intro:
-      "Useful knowledge is often scattered across documents, databases, publications, and disconnected systems. SpinWave and Witness explore how information can be preserved, structured, attributed, and independently examined.",
+      "Useful knowledge is often scattered across documents, databases, publications, and disconnected systems. SpinWave is the database layer intended to preserve that information in a structured form that can be retrieved, examined, and built upon.",
     capabilities: [
       "Information architecture",
       "Database design",
       "Knowledge management",
-      "Data provenance",
       "Research preservation",
-      "Attestation concepts",
+      "Data provenance",
     ],
     sections: [
       {
         heading: "The problem",
-        body: "Knowledge loses value when its source, version, and context are separated from the record. Storage alone does not answer who recorded something, when it changed, or what evidence supports it.",
+        body: "Knowledge loses value when its source, version, and context are separated from the record. Scattered files and disconnected systems make it difficult to know what exists, where it came from, and how it changed.",
       },
       {
-        heading: "SpinWave",
-        body: "SpinWave is the database and foundational knowledge infrastructure. It is intended to support the preservation, organization, and management of research and information.",
-      },
-      {
-        heading: "Witness",
-        body: "Witness is the secure data attestation layer. Its purpose is to support the ability to establish and examine evidence associated with records and activities. Blockchain anchoring and the public registry are part of the full Glenride architecture.",
+        heading: "The role of SpinWave",
+        body: "SpinWave is the database and foundational knowledge infrastructure. It supports the preservation, organization, retrieval, and management of research and information within the Glenride architecture.",
       },
       {
         heading: "The distinction",
-        body: "Database storage preserves and organizes records. Attestation records a claim about a record or activity so that claim can be examined later. Witness is not the database. Pearls is the data framework, and ShortageSignal is the first application built within the Glenride architecture.",
+        body: "SpinWave stores and organizes records. It is not the attestation layer. Pearls is the data framework, Pearls: ShortageSignal is the first application, and Witness records attestations about records and activities.",
       },
       {
         heading: "The Human role",
-        body: "Human judgment decides what should be recorded, what evidence is sufficient, and what conclusions a record can support. The system preserves the trail for examination.",
+        body: "Human judgment decides what should be recorded, how it should be organized, and what conclusions a record can support. The database preserves the material for examination.",
       },
       {
         heading: "What exists today",
-        body: "SpinWave has a public site and remains in development. Witness attestation pages are public through Glenride. This page does not claim that attestation proves the truth of every underlying statement.",
+        body: "SpinWave has a public site and remains in development. This page does not claim user counts, coverage totals, or completed commercial deployment.",
       },
       {
         heading: "Lessons learned",
@@ -173,6 +168,53 @@ export const CASE_STUDIES = [
     ],
     links: [
       { label: "Explore SpinWave", href: "https://spinwave.tech" },
+      { label: "Explore Glenride", href: "https://glenride.com" },
+    ],
+  },
+  {
+    slug: "witness",
+    category: "Data Attestation",
+    title: "Witness",
+    pageTitle: "Building a Secure Data Attestation Layer",
+    status: "In development",
+    summary:
+      "The secure data attestation layer for recording claims about records and activities so they can be examined later.",
+    intro:
+      "Storage alone does not answer who recorded something, when it changed, or what evidence supports it. Witness is the attestation layer intended to record those claims in a form that can be checked against the underlying record.",
+    capabilities: [
+      "Data attestation",
+      "Evidence management",
+      "Record provenance",
+      "Blockchain anchoring",
+      "Public registry design",
+    ],
+    sections: [
+      {
+        heading: "The problem",
+        body: "A record can be preserved without preserving a clear account of who made a claim about it, when that claim was made, or what evidence was available at the time.",
+      },
+      {
+        heading: "The role of Witness",
+        body: "Witness is the secure data attestation layer. It supports the ability to establish and examine evidence associated with records and activities. Blockchain anchoring and the public registry are part of the full Glenride architecture.",
+      },
+      {
+        heading: "The distinction",
+        body: "Attestation records a claim about a record or activity so that claim can be examined later. Witness is not the database. SpinWave stores and organizes the records, while Pearls provides the data framework.",
+      },
+      {
+        heading: "The Human role",
+        body: "Human judgment decides what evidence is sufficient and what conclusions an attested record can support. Attestation does not replace review.",
+      },
+      {
+        heading: "What exists today",
+        body: "Witness attestation pages are public through Glenride. This page does not claim that attestation proves the truth of every underlying statement.",
+      },
+      {
+        heading: "Lessons learned",
+        body: "A useful attestation has to stay connected to the exact record, timing, and evidence it describes. Separation weakens the claim.",
+      },
+    ],
+    links: [
       { label: "Explore Witness attestations", href: "https://glenride.com/research/attestations" },
       { label: "Explore Glenride", href: "https://glenride.com" },
     ],
@@ -398,10 +440,17 @@ export const INSIGHT_ENTRIES = [
     cta: "Read the case study",
   },
   {
-    title: "Knowledge infrastructure case study",
+    title: "SpinWave case study",
     category: "Research and Information Infrastructure",
-    body: "How SpinWave, Pearls, ShortageSignal, and Witness divide database, framework, application, and attestation responsibilities.",
-    href: "/work/knowledge-infrastructure",
+    body: "How SpinWave serves as the database and foundational knowledge infrastructure.",
+    href: "/work/spinwave",
+    cta: "Read the case study",
+  },
+  {
+    title: "Witness case study",
+    category: "Research and Information Infrastructure",
+    body: "How Witness serves as the secure data attestation layer.",
+    href: "/work/witness",
     cta: "Read the case study",
   },
   {
