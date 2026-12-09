@@ -126,11 +126,11 @@ const RAW_PROJECTS = [
   },
   {
     id: "catalog",
-    label: "The Glenride Lab Catalog",
+    label: "The Glenride Lab",
     href: "https://catalog.glenride.com",
     status: "Live",
     state: "live",
-    line: "An extension of The Glenride Lab: a public directory of Glenride work with search and filters.",
+    line: "The full catalog of Glenride work, with search and filters.",
     projects: true,
   },
   {

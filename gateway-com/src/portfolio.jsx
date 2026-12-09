@@ -447,7 +447,7 @@ export function ArchivePage() {
         The Glenride Lab
       </h1>
       <p className={`${body} mt-6 max-w-3xl`}>
-        Experiments and independent builds are preserved here because they show curiosity, experimentation, and technical exploration. Status labels and links were checked before publication.
+        Featured projects from The Glenride Lab.
       </p>
       <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
         {ARCHIVE_PROJECTS.map((project) => (
@@ -464,7 +464,7 @@ export function ArchivePage() {
         ))}
       </div>
       <p className={`${body} mt-10`}>
-        The full project index remains available at <a href="/projects" className={textLink}>Projects</a>.
+        <a href="https://catalog.glenride.com" className={textLink}>View the full Glenride Lab</a>
       </p>
     </div>
   );

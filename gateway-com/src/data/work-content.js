@@ -358,52 +358,22 @@ export const ARCHIVE_PROJECTS = [
     href: "https://bots.dvaughnhouse.com/public",
   },
   {
-    name: "Dispatch",
-    status: "Live",
-    line: "Plain-language investigations into drug shortages, supply chains, and related systems.",
-    href: "https://blog.dvaughnhouse.com",
-  },
-  {
-    name: "Homelab",
-    status: "Live",
-    line: "A public journal of home-lab builds.",
-    href: "https://homelab.dvaughnhouse.com",
-  },
-  {
-    name: "The Free-Will Machine",
-    status: "Live",
-    line: "An interactive architecture study of AI machinery that cannot override Humans.",
-    href: "https://freewill.dvaughnhouse.com",
-  },
-  {
-    name: "The Glenride Lab Catalog",
-    status: "Live",
-    line: "An extension of The Glenride Lab: a public directory of Glenride work with search and filters.",
-    href: "https://catalog.glenride.com",
-  },
-  {
     name: "Tress Column",
     status: "In development",
     line: "A fair-launch platform with a live landing page while the exchange remains in build.",
     href: "https://tc.dvaughnhouse.com",
   },
   {
-    name: "Landing Page Synthesizer",
+    name: "D’Quizz",
     status: "Live",
-    line: "A tool that returns a page design language as tokens and a starter page.",
-    href: "https://rea.dvaughnhouse.com",
+    line: "A live quiz and survey platform that turns interactive experiences into structured responses and potential leads.",
+    href: "https://dquizz.glenride.com",
   },
   {
-    name: "Skills Directory",
+    name: "Bethanny",
     status: "Live",
-    line: "A searchable directory of skills in the harness, grouped for review.",
-    href: "https://skills.dvaughnhouse.com",
-  },
-  {
-    name: "The Den",
-    status: "In development",
-    line: "A store surface for guides, tools, digests, and briefings.",
-    href: "https://den.dvaughnhouse.com",
+    line: "A skills library curated from open sources, with source attribution kept where it exists.",
+    href: "https://beth.glenride.com",
   },
 ];
 

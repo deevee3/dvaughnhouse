@@ -492,9 +492,11 @@ function contactBody() {
 
 function archiveBody() {
   return [
-    "Experiments and independent builds are preserved here because they show curiosity, experimentation, and technical exploration. Status labels and links were checked before publication.",
+    "Featured projects from The Glenride Lab.",
     "",
     ...ARCHIVE_PROJECTS.map((project) => `## ${project.name}\n\nStatus: ${project.status}\n\n${project.line}\n\n[Visit ${project.name}](${project.href})`),
+    "",
+    "[View the full Glenride Lab](https://catalog.glenride.com)",
   ].join("\n");
 }
 
@@ -615,7 +617,7 @@ export const ROUTES = [
     path: "/projects/archive",
     mdPath: "/projects/archive.md",
     title: "The Glenride Lab | D'Vaughn House",
-    summary: "The Glenride Lab preserves experimental projects including InspireWrite, Apply, Bot HQ, Dispatch, Homelab, The Free-Will Machine, and The Glenride Lab Catalog.",
+    summary: "The Glenride Lab features InspireWrite, Apply, Bot HQ, Tress Column, D’Quizz, and Bethanny.",
     aiSummary: "The Glenride Lab with concise descriptions, verified status labels, and checked links.",
     description: "The Glenride Lab: experiments and independent builds by D'Vaughn House.",
     updated: "2026-12-08",
