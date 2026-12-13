@@ -626,9 +626,10 @@ function FirstBuildPage() {
         One week. One workflow. One working system.
       </p>
       <p className="mt-6 max-w-3xl text-[1.0625rem] leading-[1.7] text-ink-soft dark:text-cream-soft">
-        Build the capacity before you need it. You&rsquo;re the one holding
-        it together. In five days, one real job in your company stops
-        depending on you, and you get a standard you can show a client.
+        More time back. More money earned. Less weight on you. You&rsquo;re
+        the one holding it together. In five days, one real job in your
+        company stops depending on you, so your evenings are yours again
+        and you can take the next job without hiring first.
       </p>
       <div className="mt-8 flex flex-wrap gap-4">
         <a
@@ -665,7 +666,8 @@ function FirstBuildPage() {
       </p>
       <p className="mt-4 max-w-3xl text-[1.0625rem] leading-[1.7] text-ink-soft dark:text-cream-soft">
         An ounce of prevention is worth more than a pound of cure. (Dr. Kaul)
-        You can build the capacity before the break.
+        Fix the job that eats your evenings before it costs you the next
+        one.
       </p>
 
       <h2 className="mt-16 font-display text-4xl font-bold tracking-tight text-ink dark:text-cream">
@@ -700,9 +702,9 @@ function FirstBuildPage() {
         of your best work. That&rsquo;s all.
       </p>
       <p className="mt-4 max-w-3xl text-[1.0625rem] leading-[1.7] text-ink-soft dark:text-cream-soft">
-        If the job isn&rsquo;t a fit on Day 1, you get a full refund before
-        any building starts. If the system doesn&rsquo;t run your real work
-        by Day 5, you don&rsquo;t pay the balance.
+        If the job isn&rsquo;t a fit on Day 1, you get a full refund. If
+        the system doesn&rsquo;t run your real work by Day 5, you get a
+        full refund.
       </p>
 
       <h2 className="mt-16 font-display text-4xl font-bold tracking-tight text-ink dark:text-cream">
@@ -741,10 +743,12 @@ function FirstBuildPage() {
           <strong className="font-bold text-ink dark:text-cream">{FIRST_BUILD_STANDARD_EXAMPLE}</strong>
           , with a{" "}
           <strong className="font-bold text-ink dark:text-cream">{FIRST_BUILD_CAP} hard cap</strong>
-          , quoted in writing before you pay anything. Two payments:{" "}
-          <strong className="font-bold text-ink dark:text-cream">$1,312.50 to start</strong>
-          ,{" "}
-          <strong className="font-bold text-ink dark:text-cream">$1,312.50 on Day 5</strong>.
+          , quoted in writing before you pay anything. Full fixed price
+          collected up front, with a{" "}
+          <strong className="font-bold text-ink dark:text-cream">
+            full refund if either gate fails
+          </strong>
+          .
         </p>
         <div className="mt-8 flex flex-wrap gap-4">
           <a
@@ -795,8 +799,9 @@ function FirstBuildPage() {
           </summary>
           <p className="mt-3 text-[1.0625rem] leading-[1.7] text-ink-soft dark:text-cream-soft">
             No engagement, no charge. The fit call carries no charge. If the job is
-            not a fit on Day 1, you get a full refund before any building
-            starts.
+            not a fit on Day 1, you get a full refund. If the system
+            doesn&rsquo;t run your real work by Day 5, you get a full
+            refund.
           </p>
         </details>
       </div>

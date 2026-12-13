@@ -260,9 +260,9 @@ function patronBody() {
 
 function firstBuildBody() {
   return [
-    "Build the capacity before you need it.",
+    "More time back. More money earned. Less weight on you.",
     "",
-    "You're the one holding it together. In five days, one real job in your company stops depending on you, and you get a standard you can show a client.",
+    "You're the one holding it together. In five days, one real job in your company stops depending on you, so your evenings are yours again and you can take the next job without hiring first.",
     "",
     `[Book a fit call](${absUrl("/first-build")}#contact). 20 minutes.`,
     "",
@@ -270,7 +270,7 @@ function firstBuildBody() {
     "",
     "Every week, you're the glue between the inbox, the spreadsheet, and the schedule. It works, until the week it doesn't. Growing makes it worse, because every new client adds to what only you can hold.",
     "",
-    "An ounce of prevention is worth more than a pound of cure. (Dr. Kaul) You can build the capacity before the break.",
+    "An ounce of prevention is worth more than a pound of cure. (Dr. Kaul) Fix the job that eats your evenings before it costs you the next one.",
     "",
     "## What happens in your automation week",
     "",
@@ -282,7 +282,7 @@ function firstBuildBody() {
     "",
     "You give about 45 minutes across the week and bring 5 to 10 examples of your best work. That's all.",
     "",
-    "If the job isn't a fit on Day 1, you get a full refund before any building starts. If the system doesn't run your real work by Day 5, you don't pay the balance.",
+    "If the job isn't a fit on Day 1, you get a full refund. If the system doesn't run your real work by Day 5, you get a full refund.",
     "",
     "## Who AI workflow automation is for",
     "",
@@ -294,7 +294,7 @@ function firstBuildBody() {
     "",
     "One working system in your tools, your examples and rules written down and yours to keep, a one page standard you can send to clients, a plain English runbook written so someone on your team can follow it, and 14 days of tuning after handoff.",
     "",
-    `**${FIRST_BUILD_RANGE}**, at **${FIRST_BUILD_RATE} per hour**. A typical build is about **${FIRST_BUILD_STANDARD_EXAMPLE}**, with a **${FIRST_BUILD_CAP} hard cap**, quoted in writing before you pay anything. Two payments: **$1,312.50 to start**, **$1,312.50 on Day 5**.`,
+    `**${FIRST_BUILD_RANGE}**, at **${FIRST_BUILD_RATE} per hour**. A typical build is about **${FIRST_BUILD_STANDARD_EXAMPLE}**, with a **${FIRST_BUILD_CAP} hard cap**, quoted in writing before you pay anything. Full fixed price collected up front, with a full refund if either gate fails.`,
     "",
     "## Who you'd be working with",
     "",
@@ -310,7 +310,7 @@ function firstBuildBody() {
     "",
     "**Who owns the system?** You do. It is built on your tools, and you keep the runbook, the standard, and your examples and rules written down.",
     "",
-    "**What if the fit call says no?** No engagement, no charge. The fit call carries no charge. If the job is not a fit on Day 1, you get a full refund before any building starts.",
+    "**What if the fit call says no?** No engagement, no charge. The fit call carries no charge. If the job is not a fit on Day 1, you get a full refund. If the system doesn't run your real work by Day 5, you get a full refund.",
     "",
     "## Start with one question",
     "",
@@ -421,7 +421,7 @@ function auditBody() {
     "",
     "Pay to lock a slot, and we do the two hours next week at a time that works. If it's not a fit, I'll tell you that on a quick call — no charge, no pitch.",
     "",
-    `The full version of this is the First Build: build the capacity before you need it, ${FIRST_BUILD_RANGE} for a five-day sprint. This is the two-hour door into it.`,
+    `The full version of this is the First Build: one week to get one job off your plate, ${FIRST_BUILD_RANGE} for a five-day sprint. This is the two-hour door into it.`,
     "",
     `Claim a slot on the [audit page](${absUrl("/audit")}) — name, email, business, your most repetitive task, and your preferred day next week. Your slot is locked once the ${AUDIT_PRICE} (tax included) is paid — or [pay now](${AUDIT_PAY_URL}).`,
   ].join("\n");
@@ -668,9 +668,9 @@ export const ROUTES = [
     mdPath: "/first-build.md",
     title: "AI Workflow Automation Services | D'Vaughn House",
     summary:
-      "AI workflow automation services: build the capacity before you need it. A five-day sprint: one real job running clean in your tools, plus a standard you can show. $2,500 to $3,500 at $175 per hour.",
+      "AI workflow automation services: more time back, more money earned, less weight on you. A five-day sprint: one real job running clean in your tools, plus a standard you can show. $2,500 to $3,500 at $175 per hour.",
     aiSummary:
-      "The First Build is an AI workflow automation service: a five-day sprint that builds the first working piece of a company's operating system, one real job running in its tools, plus a visible standard. $2,500 to $3,500 at $175 per hour. A standard build takes 15 to 20 hours, about $2,625, with a $3,500 hard cap. Fixed quote in writing before work starts.",
+      "The First Build is an AI workflow automation service: a five-day sprint that builds the first working piece of a company's operating system, one real job running in its tools, plus a one-page standard you can show a client. $2,500 to $3,500 at $175 per hour. A standard build takes 15 to 20 hours, about $2,625, with a $3,500 hard cap. Fixed quote in writing before work starts.",
     description:
       "AI workflow automation services: one workflow automated in a week for $2,500 to $3,500, fixed quote, human check on every output. Book a fit call.",
     updated: "2026-11-26",

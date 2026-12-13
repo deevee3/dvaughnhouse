@@ -65,7 +65,7 @@ export function ThoughtsPage() {
             The First Build
           </p>
           <h2 className="mt-3 font-display text-3xl font-bold tracking-tight text-ink dark:text-cream">
-            Build the capacity before you need it.
+            More time with your family. A quieter phone at night.
           </h2>
           <p className="mt-4 text-[1.0625rem] leading-[1.7] text-ink-soft dark:text-cream-soft">
             I expect every company to have the same AI tools soon. Speed
